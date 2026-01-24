@@ -96,7 +96,7 @@ export default function ArchitecturePage() {
         and can be reused across different platforms.
       </p>
 
-      <h3>Folder Structure</h3>
+      <h3>Model Folder Structure</h3>
       <CodeBlock>
 {`src/
 ├── domain/               # Business layer
@@ -161,7 +161,7 @@ export const updateProfileSchema = z.object({
         delegates all actions back to it. Views should be "dumb" components with no business logic.
       </p>
 
-      <h3>Folder Structure</h3>
+      <h3>View Folder Structure</h3>
       <CodeBlock>
 {`src/
 ├── app/                        # Expo Router pages
@@ -229,7 +229,7 @@ export function ProfileScreen() {
         everything the View needs through a clean interface.
       </p>
 
-      <h3>Folder Structure</h3>
+      <h3>ViewModel Folder Structure</h3>
       <CodeBlock>
 {`src/
 └── presentation/
