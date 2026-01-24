@@ -18,6 +18,7 @@ export function Header() {
     { href: "#features", label: "Features" },
     { href: "#architecture", label: "Architecture" },
     { href: "#tech-stack", label: "Tech Stack" },
+    { href: "/docs", label: "Docs" },
     { href: "#get-started", label: "Get Started" },
   ];
 

@@ -32,6 +32,71 @@ body {
   }
 }
 
+/* Prose customization for docs */
+.prose {
+  @apply text-slate-300;
+}
+
+.prose h1 {
+  @apply text-white;
+}
+
+.prose h2 {
+  @apply text-white border-b border-slate-800 pb-2;
+}
+
+.prose h3, .prose h4 {
+  @apply text-white;
+}
+
+.prose a {
+  @apply text-blue-400 hover:text-blue-300 no-underline;
+}
+
+.prose code {
+  @apply text-blue-400 bg-slate-800/50 px-1.5 py-0.5 rounded text-sm;
+}
+
+.prose pre {
+  @apply bg-slate-900/50 border border-slate-800/50;
+}
+
+.prose strong {
+  @apply text-white font-semibold;
+}
+
+.prose ul, .prose ol {
+  @apply text-slate-300;
+}
+
+.prose blockquote {
+  @apply border-l-blue-500 text-slate-400;
+}
+
+.prose kbd {
+  @apply bg-slate-800 text-slate-300 px-2 py-1 rounded text-sm border border-slate-700;
+}
+
+.prose .lead {
+  @apply text-slate-400 text-lg;
+}
+
+.prose table {
+  @apply w-full border-collapse;
+}
+
+.prose thead {
+  @apply bg-slate-800/50;
+}
+
+.prose th {
+  @apply text-left px-4 py-2 text-slate-300 font-semibold;
+}
+
+.prose td {
+  @apply px-4 py-2 border-t border-slate-800/50;
+}
+
 /* Custom scrollbar */
 ::-webkit-scrollbar {
   width: 8px;
@@ -53,4 +118,32 @@ body {
 /* Selection */
 ::selection {
   background: rgba(59, 130, 246, 0.3);
+}
+
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+}
+
+/* Heading anchors */
+.prose h2,
+.prose h3 {
+  scroll-margin-top: 100px;
+  position: relative;
+}
+
+.prose h2:hover .anchor-link,
+.prose h3:hover .anchor-link {
+  opacity: 1;
+}
+
+.anchor-link {
+  opacity: 0;
+  transition: opacity 0.2s;
+  position: absolute;
+  left: -1.5rem;
+  color: rgb(59, 130, 246);
+  font-weight: normal;
+  text-decoration: none;
 }
